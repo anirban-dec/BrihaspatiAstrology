@@ -1,0 +1,42 @@
+.privacy-section {
+  background-image: linear-gradient(to bottom, #01163075),
+    url("services-hero-bg.png");
+  background-size: cover;
+  background-position: center;
+  padding: 70px 0 80px;
+  color: #f8f9fa;
+}
+
+/* Big golden heading */
+.privacy-title {
+  font-size: 40px;
+  padding-top: 7rem;
+  font-family: "playsfair display", serif;
+  color: #f7d77c; /* golden color */
+}
+
+/* Card-style box */
+.privacy-card {
+  background-color: #024546;
+  border-radius: 10px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  text-align: left;
+}
+
+/* Subheadings inside card */
+.privacy-subheading {
+  color: #ffe100 !important;
+}
+
+/* Body text */
+.privacy-card p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Responsive heading size */
+@media (max-width: 576px) {
+  .privacy-title {
+    font-size: 2.2rem;
+  }
+}

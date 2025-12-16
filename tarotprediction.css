@@ -1,0 +1,85 @@
+/* Tarot Prediction Section */
+.tarot-prediction-section {
+  background: radial-gradient(circle at center, #00546a, #000910);
+  color: #ffffff;
+  font-family: "Times New Roman", serif;
+}
+
+/* Main title */
+.tarot-main-title {
+  font-size: 40px;
+  font-weight: 700;
+  color: #ffd86b;
+  padding-top: 5rem;
+}
+
+/* Card title */
+.tarot-card-title {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+/* Card image wrapper */
+.tarot-card-wrapper {
+  max-width: 220px;
+  border-radius: 10px;
+  border: 5px solid #7c0015;
+  overflow: hidden;
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Prediction boxes */
+.prediction-box {
+  background: #03141f;
+  border-radius: 16px;
+  padding: 24px 24px;
+  box-shadow: 0 0px 22px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 216, 107, 0.6);
+  transition: all 0.3s ease;
+}
+.prediction-box:hover {
+  background: #012842;
+  cursor: pointer;
+  border: 1px solid rgba(255, 216, 107, 0.6);
+}
+
+.prediction-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #ffd86b;
+}
+
+.prediction-box p {
+  font-size: 13px;
+}
+
+/* CTA button */
+.tarot-cta-btn {
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-family: "poppins", sans-serif;
+}
+
+.tarot-cta-btn:hover {
+  background: #f5ff97;
+  color: #001322;
+}
+
+/* Responsive tweaks */
+@media (max-width: 767.98px) {
+  .tarot-main-title {
+    font-size: 2.1rem;
+  }
+  .tarot-card-title {
+    font-size: 1.7rem;
+  }
+  .prediction-box {
+    padding: 18px 16px;
+  }
+}

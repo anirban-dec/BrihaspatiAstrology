@@ -1,0 +1,104 @@
+/* Service table styling */
+.table-service-page {
+  background: radial-gradient(
+    circle at top,
+    #0a2a3d 0%,
+    #02131f 55%,
+    #000710 100%
+  );
+  color: #f8f9fa;
+  padding-bottom: 10rem;
+}
+
+.table-service-page .table {
+  margin-bottom: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: "Playfair Display", serif;
+}
+
+.table-service-page .table thead th,
+.table-service-page .table tbody td {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 1.1rem 0.75rem;
+  background-color: #082234;
+}
+
+.table-service-page .table thead th {
+  font-size: 1.05rem;
+  font-weight: 600;
+  background-color: #0b2f45;
+  vertical-align: middle;
+  color: white;
+}
+
+.table-service-page .table tbody td {
+  font-size: 13px;
+  font-weight: 500;
+  color: white;
+  font-family: "poppins";
+}
+
+.table-service-page .service-col {
+  min-width: 220px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.table-service-page .sub-text {
+  font-size: 0.85rem;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+/* Rounded corners like the design */
+.table-service-page .table thead th:first-child {
+  border-top-left-radius: 6px;
+  color: white;
+}
+.table-service-page .table thead th:last-child {
+  border-top-right-radius: 6px;
+}
+.table-service-page .table tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 6px;
+}
+.table-service-page .table tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 6px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 767.98px) {
+  .table-service-page .table thead th,
+  .table-service-page .table tbody td {
+    padding: 0.7rem 0.45rem;
+    font-size: 0.8rem;
+  }
+
+  .table-service-page .service-col {
+    min-width: 160px;
+  }
+}
+.table-service-page .table-responsive {
+  overflow-x: auto;
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #6bb6ff #0a1824;
+}
+
+/* Chrome, Edge, Safari Scrollbar */
+.table-service-page .table-responsive::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-service-page .table-responsive::-webkit-scrollbar-track {
+  background: #0a1824;
+  border-radius: 10px;
+}
+
+.table-service-page .table-responsive::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #3ea0ff, #79d0ff);
+  border-radius: 10px;
+}
+
+.table-service-page .table-responsive::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(90deg, #2d8be0, #66c4f8);
+}

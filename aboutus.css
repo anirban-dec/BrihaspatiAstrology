@@ -1,0 +1,64 @@
+.aboutuspage {
+  margin-top: 3rem;
+  height: fit-content;
+}
+.aboutme2 {
+  background: linear-gradient(to bottom, #0d333f, #001829);
+  color: #ffffff;
+}
+
+/* image card */
+.aboutme2-image-wrapper {
+  background-color: #000;
+  min-height: 320px;
+}
+
+/* keep image nicely cropped */
+.aboutme2-image-wrapper img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* vertical golden divider */
+.aboutme2-divider {
+  width: 10px;
+  height: 70%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffeb8a, #e0b43b);
+}
+
+/* heading + text */
+.aboutme2-title {
+  font-size: 40px;
+  font-family: "Playfair Display", serif;
+  color: #fdff85;
+}
+
+.aboutme2-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #f3f3f3;
+}
+.stat-circle {
+  width: 120px;
+  height: 120px;
+}
+.stat-inner {
+  font-size: 23px;
+}
+/* mobile tweaks */
+@media (max-width: 767.98px) {
+  .aboutme2-image-wrapper {
+    min-height: 260px;
+  }
+
+  .aboutme2 {
+    text-align: center;
+  }
+}
+
+.reviews-section {
+  background: linear-gradient(to bottom, #04121d, #001e24);
+  margin-top: -6rem;
+}
